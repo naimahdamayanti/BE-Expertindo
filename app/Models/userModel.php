@@ -7,7 +7,7 @@ use CodeIgniter\Model;
 class UserModel extends Model
 {
     protected $table = 'user';
-    protected $primaryKey = 'id_user';
-    protected $allowedFields = ['email', 'password', 'role'];
+    protected $primaryKey = 'id';
+    protected $allowedFields = ['email', 'nama', 'password', 'role'];
     protected $useTimestamps = false;
 }

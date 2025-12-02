@@ -21,31 +21,43 @@ $routes->group('api', ['namespace' => 'App\Controllers'], static function ($rout
 
     // 📚 Artikel
     $routes->resource('artikel', [
-        'controller' => 'Artikel',
+        'controller' => 'ArtikelController',
         'only' => ['index', 'show', 'create', 'update', 'delete']
     ]);
 
     // 🏫 In House Training
     $routes->resource('in-house-training', [
-        'controller' => 'InHouseTraining',
+        'controller' => 'InHouseTrainingController',
         'only' => ['index', 'show', 'create', 'update', 'delete']
     ]);
 
     // 🗓 Jadwal
     $routes->resource('jadwal', [
-        'controller' => 'Jadwal',
+        'controller' => 'JadwalController',
         'only' => ['index', 'show', 'create', 'update', 'delete']
     ]);
 
     // 👨‍🏫 Staff Ahli
     $routes->resource('staff-ahli', [
-        'controller' => 'StaffAhli',
+        'controller' => 'StaffAhliController',
         'only' => ['index', 'show', 'create', 'update', 'delete']
     ]);
 
     // 💬 Testimoni
     $routes->resource('testimoni', [
-        'controller' => 'Testimoni',
+        'controller' => 'TestimoniController',
+        'only' => ['index', 'show', 'create', 'update', 'delete']
+    ]);
+
+    // 📜 Sertifikasi
+    $routes->resource('sertifikasi', [
+        'controller' => 'SertifikasiController',
+        'only' => ['index', 'show', 'create', 'update', 'delete']
+    ]);
+
+    // 🎓 Public Training
+    $routes->resource('publictraining', [
+        'controller' => 'PublicController',
         'only' => ['index', 'show', 'create', 'update', 'delete']
     ]);
 });

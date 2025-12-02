@@ -32,7 +32,7 @@ class AuthController extends ResourceController
 
         // Hash password
         $data['password'] = password_hash($data['password'], PASSWORD_DEFAULT);
-        $data['role'] = $data['role'] ?? 'user';
+        $data['role'] = 'user';
 
         if ($this->model->insert($data)) {
             return $this->respondCreated([
@@ -69,7 +69,7 @@ class AuthController extends ResourceController
             'status' => 'success',
             'message' => 'Login berhasil',
             'user' => [
-                'id_user' => $user['id_user'],
+                'id' => $user['id'],
                 'email' => $user['email'],
                 'role' => $user['role']
             ]
