@@ -28,17 +28,15 @@ class PublicController extends ResourceController
 
     public function create()
     {
-        $rules = [
-            'nama' => 'required',
-            'deskripsi' => 'required'
-        ];
-
-        if (!$this->validate($rules)) {
-            return $this->failValidationErrors($this->validator->getErrors());
+        $data = $this->request->getJSON(true);
+        if ($this->model->insert($data)) {
+            return $this->respondCreated([
+                'status'  => 'success',
+                'message' => 'Public Training berhasil dibuat',
+                'data'    => $data
+            ]);
         }
-
-        $this->model->insert($this->request->getPost());
-        return $this->respondCreated(['message' => 'Public Training berhasil ditambahkan']);
+        return $this->fail('Gagal menambahkan public training');
     }
 
     public function update($id = null)

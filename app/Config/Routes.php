@@ -60,4 +60,13 @@ $routes->group('api', ['namespace' => 'App\Controllers'], static function ($rout
         'controller' => 'PublicController',
         'only' => ['index', 'show', 'create', 'update', 'delete']
     ]);
+
+    // 📞 Kontak
+    $routes->resource('kontak', ['controller' => 'KontakController', 'only' => ['index', 'show', 'create', 'update', 'delete']]); // 📞 Kont
+    
+    // 👨‍💼 Konsultan
+    $routes->resource('konsultan', [
+        'controller' => 'KonsultanController',
+        'only' => ['index', 'show', 'create', 'update', 'delete']
+    ]);
 });

@@ -30,8 +30,7 @@ class SertifikasiController extends ResourceController
     public function create()
     {
         $rules = [
-            'nama' => 'required',
-            'deskripsi' => 'required'
+            'gambar' => 'required',
         ];
 
         if (!$this->validate($rules)) {

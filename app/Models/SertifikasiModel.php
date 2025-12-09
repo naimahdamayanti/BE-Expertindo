@@ -12,7 +12,7 @@ class SertifikasiModel extends Model
     protected $returnType       = 'array';
     protected $useSoftDeletes   = false;
     protected $protectFields    = true;
-    protected $allowedFields    = ['nama','deskripsi'];
+    protected $allowedFields    = ['gambar'];
 
     protected bool $allowEmptyInserts = false;
     protected bool $updateOnlyChanged = true;
